@@ -1,1 +1,1 @@
-# Simple QT GUI sink with ability to save data
+### Simple QT GUI sink with ability to save data
